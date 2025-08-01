@@ -1,0 +1,48 @@
+
+# Create Channel Request
+
+## Structure
+
+`CreateChannelRequest`
+
+## Fields
+
+| Name | Type | Tags | Description |
+|  --- | --- | --- | --- |
+| `groupGuid` | `string` | Required | - |
+| `guid` | `string` | Required | - |
+| `name` | `string` | Required | - |
+| `modified` | `string` | Required | - |
+| `created` | `string` | Required | - |
+| `bitlinks` | [`Bitlink3[]`](../../doc/models/bitlink-3.md) | Required | - |
+
+## Example (as JSON)
+
+```json
+{
+  "group_guid": "cupidatat reprehenderi",
+  "guid": "in labore",
+  "name": "exercitation",
+  "modified": "ea",
+  "created": "Lorem id",
+  "bitlinks": [
+    {
+      "campaign_guid": {
+        "value": "<Error: Too many levels of nesting to fake this schema>"
+      },
+      "bitlink_id": {
+        "value": "<Error: Too many levels of nesting to fake this schema>"
+      }
+    },
+    {
+      "campaign_guid": {
+        "value": "<Error: Too many levels of nesting to fake this schema>"
+      },
+      "bitlink_id": {
+        "value": "<Error: Too many levels of nesting to fake this schema>"
+      }
+    }
+  ]
+}
+```
+
